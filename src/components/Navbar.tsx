@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, Phone, Mail } from 'lucide-react';
+import { Menu, X, Mail } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 const Navbar = () => {
@@ -9,11 +9,10 @@ const Navbar = () => {
 
   const navigation = [
     { name: 'Home', href: '/' },
-    { name: 'About', href: '/about' },
-    { name: 'Research', href: '/research' },
     { name: 'Blog', href: '/blog' },
-    { name: 'Team', href: '/team' },
+    { name: 'About', href: '/about' },
     { name: 'Contact', href: '/contact' },
+    { name: 'Privacy', href: '/privacy' },
   ];
 
   const isActive = (href: string) => location.pathname === href;
@@ -26,10 +25,10 @@ const Navbar = () => {
           <div className="flex-shrink-0">
             <Link to="/" className="flex items-center space-x-2">
               <div className="w-8 h-8 bg-primary rounded-md flex items-center justify-center">
-                <span className="text-primary-foreground font-bold text-sm">P</span>
+                <span className="text-primary-foreground font-bold text-sm">N</span>
               </div>
               <span className="font-semibold text-lg text-foreground">
-                Phage Research Center
+                News & Stories
               </span>
             </Link>
           </div>
@@ -37,12 +36,8 @@ const Navbar = () => {
           {/* Contact Info - Desktop */}
           <div className="hidden lg:flex items-center space-x-6 text-sm text-muted-foreground">
             <div className="flex items-center space-x-2">
-              <Phone className="w-4 h-4" />
-              <span>+1 (555) 123-4567</span>
-            </div>
-            <div className="flex items-center space-x-2">
               <Mail className="w-4 h-4" />
-              <span>info@phageresearch.org</span>
+              <span>contact@newsstories.com</span>
             </div>
           </div>
 
@@ -103,13 +98,9 @@ const Navbar = () => {
             ))}
             <div className="border-t border-border pt-4 mt-4">
               <div className="px-3 py-2 text-sm text-muted-foreground">
-                <div className="flex items-center space-x-2 mb-2">
-                  <Phone className="w-4 h-4" />
-                  <span>+1 (555) 123-4567</span>
-                </div>
                 <div className="flex items-center space-x-2">
                   <Mail className="w-4 h-4" />
-                  <span>info@phageresearch.org</span>
+                  <span>contact@newsstories.com</span>
                 </div>
               </div>
             </div>

@@ -8,7 +8,6 @@ import {
   Package, 
   Tags, 
   FolderOpen, 
-  ShoppingCart, 
   LogOut,
   Menu,
   X
@@ -72,10 +71,9 @@ const AdminLayout = () => {
 
   const menuItems = [
     { name: "Dashboard", path: "/admin", icon: LayoutDashboard },
-    { name: "Products", path: "/admin/products", icon: Package },
+    { name: "Posts", path: "/admin/posts", icon: Package },
     { name: "Categories", path: "/admin/categories", icon: FolderOpen },
     { name: "Tags", path: "/admin/tags", icon: Tags },
-    { name: "Orders", path: "/admin/orders", icon: ShoppingCart },
   ];
 
   if (loading) {
