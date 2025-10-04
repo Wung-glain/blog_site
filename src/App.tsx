@@ -32,6 +32,8 @@ const App = () => (
           <Route path="/admin/*" element={<AdminLayout />}>
             <Route index element={<AdminDashboard />} />
             <Route path="posts" element={<AdminPosts />} />
+            <Route path="posts/new" element={<AdminPostEditor />} />
+            <Route path="posts/edit/:id" element={<AdminPostEditor />} />
           </Route>
           
           {/* Public routes - with navbar/footer */}
