@@ -44,14 +44,14 @@ const ContactPage = () => {
     {
       icon: Mail,
       title: "Email",
-      details: ["info@phageresearch.org", "research@phageresearch.org"],
+      details: ["contact@newsstories.com", "editorial@newsstories.com"],
       description: "Send us an email and we'll respond within 24 hours"
     },
     {
       icon: MapPin,
       title: "Address",
-      details: ["123 Research Drive", "Medical District, City 12345", "United States"],
-      description: "Visit us at our state-of-the-art research facility"
+      details: ["Digital News Platform", "Online Worldwide", "Global Coverage"],
+      description: "Serving readers globally through our digital platform"
     },
     {
       icon: Clock,
@@ -64,28 +64,28 @@ const ContactPage = () => {
   const departments = [
     {
       title: "General Inquiries",
-      email: "info@phageresearch.org",
-      description: "For general questions about our research center and services"
+      email: "contact@newsstories.com",
+      description: "For general questions about our platform and content"
     },
     {
-      title: "Research Collaboration",
-      email: "research@phageresearch.org",
-      description: "For partnership opportunities and collaborative research"
+      title: "Editorial Team",
+      email: "editorial@newsstories.com",
+      description: "Story submissions, content ideas, and editorial partnerships"
     },
     {
-      title: "Clinical Trials",
-      email: "clinical@phageresearch.org",
-      description: "Information about ongoing clinical trials and patient enrollment"
+      title: "Advertising",
+      email: "advertising@newsstories.com",
+      description: "Advertising opportunities and sponsored content inquiries"
     },
     {
       title: "Media & Press",
-      email: "media@phageresearch.org",
+      email: "media@newsstories.com",
       description: "For press inquiries and media relations"
     },
     {
       title: "Careers",
-      email: "careers@phageresearch.org",
-      description: "Employment opportunities and internship programs"
+      email: "careers@newsstories.com",
+      description: "Join our team of writers, editors, and content creators"
     }
   ];
 
@@ -98,8 +98,8 @@ const ContactPage = () => {
             Contact Us
           </h1>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Get in touch with our research team for collaboration opportunities, 
-            clinical trial information, or general inquiries about our work.
+            Get in touch with our editorial team for story submissions, feedback, 
+            partnership opportunities, or general inquiries.
           </p>
         </div>
 
@@ -247,47 +247,19 @@ const ContactPage = () => {
           </div>
         </section>
 
-        {/* Map Section */}
-        <section className="mb-16">
-          <div className="text-center mb-8">
-            <h2 className="text-3xl font-bold text-foreground mb-4">
-              Visit Our Facility
-            </h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Located in the heart of the medical district, our research center features 
-              state-of-the-art laboratories and collaborative spaces.
-            </p>
-          </div>
-
-          <Card className="shadow-card overflow-hidden">
-            <div className="aspect-video bg-muted flex items-center justify-center">
-              <div className="text-center text-muted-foreground">
-                <MapPin className="w-12 h-12 mx-auto mb-4" />
-                <p className="text-lg font-medium">Interactive Map</p>
-                <p className="text-sm">Google Maps integration would be embedded here</p>
-                <p className="text-sm mt-2">123 Research Drive, Medical District</p>
-              </div>
-            </div>
-          </Card>
-        </section>
-
-        {/* Emergency Contact */}
+        {/* Connect With Us */}
         <section className="gradient-hero rounded-2xl p-8 md:p-12 text-center text-white">
           <h2 className="text-3xl font-bold mb-4">
-            Emergency Contact
+            Join Our Community
           </h2>
           <p className="text-xl mb-6 text-white/90 max-w-2xl mx-auto">
-            For urgent matters related to ongoing clinical trials or patient safety, 
-            please use our emergency contact line available 24/7.
+            Stay connected with us on social media for the latest updates, trending stories, 
+            and exclusive content from our editorial team.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <div className="flex items-center space-x-2 text-lg font-medium">
-              <Phone className="w-5 h-5" />
-              <span>Emergency: +1 (555) 911-PHAGE</span>
-            </div>
-            <div className="flex items-center space-x-2 text-lg font-medium">
               <Mail className="w-5 h-5" />
-              <span>emergency@phageresearch.org</span>
+              <span>contact@newsstories.com</span>
             </div>
           </div>
         </section>

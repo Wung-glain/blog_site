@@ -1,55 +1,55 @@
-import { Target, Eye, Award, Users, FlaskConical, HeartHandshake } from 'lucide-react';
+import { Target, Eye, Award, Users, BookOpen, TrendingUp } from 'lucide-react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 
 const AboutPage = () => {
   const values = [
     {
-      icon: FlaskConical,
-      title: "Scientific Excellence",
-      description: "We maintain the highest standards of scientific rigor and research integrity in all our work."
+      icon: BookOpen,
+      title: "Quality Journalism",
+      description: "We maintain the highest standards of journalistic integrity and fact-based reporting."
     },
     {
       icon: Users,
-      title: "Collaborative Approach",
-      description: "We foster collaboration between researchers, clinicians, and industry partners worldwide."
+      title: "Community First",
+      description: "We foster a community of engaged readers and value diverse perspectives and conversations."
     },
     {
-      icon: HeartHandshake,
-      title: "Patient-Centered Care",
-      description: "Our research is driven by the goal of improving patient outcomes and quality of life."
+      icon: TrendingUp,
+      title: "Trending Topics",
+      description: "Our content covers the stories that matter most, from lifestyle to entertainment and beyond."
     },
     {
       icon: Award,
-      title: "Innovation Leadership",
-      description: "We pioneer breakthrough technologies and methodologies in bacteriophage research."
+      title: "Excellence in Storytelling",
+      description: "We craft compelling narratives that inform, inspire, and entertain our global audience."
     }
   ];
 
   const milestones = [
     {
-      year: "2010",
-      title: "Center Established",
-      description: "Founded with a mission to advance bacteriophage research and combat antibiotic resistance."
-    },
-    {
-      year: "2015",
-      title: "First Clinical Trial",
-      description: "Launched our first clinical trial for phage therapy in treating resistant bacterial infections."
-    },
-    {
       year: "2018",
-      title: "Research Expansion",
-      description: "Expanded facilities and research capabilities with state-of-the-art laboratory equipment."
+      title: "Platform Launched",
+      description: "Founded with a mission to deliver engaging, high-quality news and lifestyle content."
     },
     {
-      year: "2020",
+      year: "2019",
+      title: "1 Million Readers",
+      description: "Reached our first million monthly readers, establishing ourselves as a trusted news source."
+    },
+    {
+      year: "2021",
+      title: "Content Expansion",
+      description: "Expanded our coverage to include entertainment, lifestyle, and trending topics."
+    },
+    {
+      year: "2022",
       title: "Global Recognition",
-      description: "Received international recognition for breakthrough discoveries in phage therapy applications."
+      description: "Received industry awards for innovative digital journalism and reader engagement."
     },
     {
-      year: "2023",
-      title: "Industry Partnerships",
-      description: "Established partnerships with leading pharmaceutical companies for therapeutic development."
+      year: "2024",
+      title: "Community Growth",
+      description: "Grew to serve over 5 million monthly readers worldwide with diverse, quality content."
     }
   ];
 
@@ -59,11 +59,11 @@ const AboutPage = () => {
         {/* Header */}
         <div className="text-center mb-16">
           <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-            About Our Research Center
+            About News & Stories
           </h1>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Pioneering the future of infectious disease treatment through innovative 
-            bacteriophage research and therapeutic development.
+            Your trusted source for engaging news, lifestyle content, and stories that matter 
+            to you and your community.
           </p>
         </div>
 
@@ -78,11 +78,10 @@ const AboutPage = () => {
             </CardHeader>
             <CardContent>
               <CardDescription className="text-base leading-relaxed">
-                To advance the field of bacteriophage research through cutting-edge scientific 
-                investigation, developing innovative phage-based therapies that address the 
-                growing challenge of antibiotic-resistant bacterial infections. We are committed 
-                to translating laboratory discoveries into clinical applications that improve 
-                patient outcomes worldwide.
+                To deliver high-quality, engaging news and lifestyle content that informs, 
+                inspires, and entertains. We are committed to journalistic integrity, diverse 
+                perspectives, and stories that matter to our global community. Our mission is 
+                to be the trusted voice that keeps you connected to the world around you.
               </CardDescription>
             </CardContent>
           </Card>
@@ -96,42 +95,38 @@ const AboutPage = () => {
             </CardHeader>
             <CardContent>
               <CardDescription className="text-base leading-relaxed">
-                To be the world's leading center for bacteriophage research, recognized for 
-                our scientific excellence, innovative approaches, and transformative impact 
-                on global health. We envision a future where phage therapy is a cornerstone 
-                of precision medicine, offering personalized treatment solutions for patients 
-                with antibiotic-resistant infections.
+                To be the go-to digital platform for readers worldwide seeking authentic, 
+                engaging, and diverse content. We envision a future where quality journalism 
+                and storytelling thrive, where communities are informed and empowered, and 
+                where every story we share makes a meaningful connection with our audience.
               </CardDescription>
             </CardContent>
           </Card>
         </div>
 
-        {/* About Bacteriophage Research */}
+        {/* What We Cover */}
         <section className="mb-20">
           <div className="bg-muted rounded-2xl p-8 md:p-12">
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
-              The Importance of Bacteriophage Research
+              What We Cover
             </h2>
             <div className="prose prose-lg max-w-none">
               <p className="text-muted-foreground leading-relaxed mb-6">
-                Bacteriophages, or "phages," are viruses that specifically target and destroy bacteria. 
-                As the most abundant biological entities on Earth, they play a crucial role in maintaining 
-                bacterial populations and ecosystem balance. In medical applications, phages offer a 
-                promising alternative to traditional antibiotics, especially in treating infections 
-                caused by antibiotic-resistant bacteria.
+                News & Stories is your comprehensive source for content that matters. We cover breaking news, 
+                trending topics, lifestyle guides, entertainment updates, and human interest stories that 
+                resonate with diverse audiences worldwide. Our editorial team works tirelessly to bring you 
+                accurate, engaging, and timely content across multiple categories.
               </p>
               <p className="text-muted-foreground leading-relaxed mb-6">
-                The rise of antibiotic resistance represents one of the most pressing challenges in 
-                modern medicine. Each year, antibiotic-resistant infections affect millions of people 
-                worldwide, leading to increased mortality, longer hospital stays, and higher healthcare costs. 
-                Phage therapy offers a targeted, adaptive approach to treatment that can evolve alongside 
-                bacterial resistance mechanisms.
+                In today's fast-paced digital world, staying informed is more important than ever. Our platform 
+                combines traditional journalistic values with modern storytelling techniques to deliver content 
+                that is both informative and enjoyable to read. From in-depth features to quick news updates, 
+                we cater to readers with varying interests and preferences.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                Our research focuses on understanding phage-bacteria interactions, developing safe and 
-                effective phage-based therapeutics, and establishing clinical protocols for phage therapy 
-                implementation. Through rigorous scientific investigation and clinical trials, we are 
-                working to bring this revolutionary treatment approach to patients in need.
+                Our commitment to quality means every article is carefully researched, fact-checked, and crafted 
+                to provide value to our readers. We believe in the power of storytelling to educate, inspire, 
+                and connect people, and we're dedicated to maintaining the trust our community places in us.
               </p>
             </div>
           </div>
@@ -177,7 +172,7 @@ const AboutPage = () => {
               Our Journey
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Key milestones in our mission to advance bacteriophage research and therapy.
+              Key milestones in our mission to deliver quality news and engaging stories.
             </p>
           </div>
 

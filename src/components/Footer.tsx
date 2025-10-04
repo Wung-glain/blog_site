@@ -7,18 +7,17 @@ const Footer = () => {
   const quickLinks = [
     { name: 'Home', href: '/' },
     { name: 'About', href: '/about' },
-    { name: 'Research', href: '/research' },
     { name: 'Blog', href: '/blog' },
-    { name: 'Team', href: '/team' },
     { name: 'Contact', href: '/contact' },
+    { name: 'Privacy', href: '/privacy' },
   ];
 
-  const researchAreas = [
-    'Antibiotic Resistance',
-    'Phage Therapy',
-    'Bacterial Infections',
-    'Microbiome Research',
-    'Clinical Trials',
+  const categories = [
+    'Breaking News',
+    'Lifestyle',
+    'Entertainment',
+    'Trending Topics',
+    'Features',
   ];
 
   return (
@@ -29,15 +28,15 @@ const Footer = () => {
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
               <div className="w-8 h-8 bg-primary-foreground rounded-md flex items-center justify-center">
-                <span className="text-primary font-bold text-sm">P</span>
+                <span className="text-primary font-bold text-sm">N</span>
               </div>
               <span className="font-semibold text-lg">
-                Phage Research Center
+                News & Stories
               </span>
             </div>
             <p className="text-primary-foreground/80 text-sm leading-relaxed">
-              Leading the fight against antibiotic resistance through innovative 
-              bacteriophage research and therapy development.
+              Your trusted source for engaging news, lifestyle content, and stories 
+              that matter to you and your community.
             </p>
             <div className="flex space-x-4">
               <Button variant="ghost" size="sm" className="text-primary-foreground hover:bg-primary-foreground/10 p-2">
@@ -69,14 +68,14 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Research Areas */}
+          {/* Categories */}
           <div className="space-y-4">
-            <h3 className="font-semibold text-lg">Research Areas</h3>
+            <h3 className="font-semibold text-lg">Categories</h3>
             <ul className="space-y-2">
-              {researchAreas.map((area) => (
-                <li key={area}>
+              {categories.map((category) => (
+                <li key={category}>
                   <span className="text-primary-foreground/80 text-sm">
-                    {area}
+                    {category}
                   </span>
                 </li>
               ))}
@@ -93,11 +92,11 @@ const Footer = () => {
               </div>
               <div className="flex items-center space-x-2 text-sm text-primary-foreground/80">
                 <Mail className="w-4 h-4 flex-shrink-0" />
-                <span>info@phageresearch.org</span>
+                <span>contact@newsstories.com</span>
               </div>
               <div className="flex items-center space-x-2 text-sm text-primary-foreground/80">
                 <MapPin className="w-4 h-4 flex-shrink-0" />
-                <span>123 Research Drive, Medical District</span>
+                <span>Digital News Platform</span>
               </div>
             </div>
             
@@ -121,7 +120,7 @@ const Footer = () => {
 
         <div className="border-t border-primary-foreground/20 mt-8 pt-8 text-center">
           <p className="text-primary-foreground/60 text-sm">
-            © {new Date().getFullYear()} Medical Bacteriophage Research Center. All rights reserved.
+            © {new Date().getFullYear()} News & Stories. All rights reserved.
           </p>
         </div>
       </div>

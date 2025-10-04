@@ -4,7 +4,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Medical Bacteriophage Research Center Design System */
+/* News & Stories Design System */
 
 @layer base {
   :root {
@@ -17,17 +17,17 @@
     --popover: 0 0% 100%;
     --popover-foreground: 213 20% 25%;
 
-    /* Medical Navy Primary */
-    --primary: 217 91% 20%;
+    /* News Primary - Deep Blue */
+    --primary: 220 90% 28%;
     --primary-foreground: 0 0% 100%;
-    --primary-light: 217 91% 35%;
-    --primary-dark: 217 91% 15%;
+    --primary-light: 220 90% 40%;
+    --primary-dark: 220 90% 20%;
 
-    /* Light Blue Secondary */
-    --secondary: 213 94% 68%;
+    /* Vibrant Accent - Orange */
+    --secondary: 25 95% 53%;
     --secondary-foreground: 0 0% 100%;
-    --secondary-light: 213 94% 80%;
-    --secondary-dark: 213 94% 55%;
+    --secondary-light: 25 95% 65%;
+    --secondary-dark: 25 95% 45%;
 
     /* Gray Accents */
     --muted: 210 12% 95%;
@@ -45,12 +45,12 @@
 
     --radius: 0.75rem;
 
-    /* Medical Gradients */
+    /* Modern Gradients */
     --gradient-hero: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-light)));
     --gradient-card: linear-gradient(145deg, hsl(var(--card)), hsl(var(--muted)));
-    --gradient-accent: linear-gradient(90deg, hsl(var(--secondary-light)), hsl(var(--secondary)));
+    --gradient-accent: linear-gradient(90deg, hsl(var(--secondary)), hsl(var(--secondary-light)));
 
-    /* Professional Shadows */
+    /* Elegant Shadows */
     --shadow-card: 0 4px 12px -2px hsl(var(--primary) / 0.1);
     --shadow-hover: 0 8px 25px -5px hsl(var(--primary) / 0.15);
     --shadow-hero: 0 20px 40px -10px hsl(var(--primary) / 0.2);
@@ -124,7 +124,7 @@
     @apply bg-background text-foreground font-inter;
   }
 
-  /* Custom utility classes for medical design */
+  /* Custom utility classes for news design */
   .gradient-hero {
     background: var(--gradient-hero);
   }
